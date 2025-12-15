@@ -1,0 +1,30 @@
+# Dart/Flutter
+.dart_tool/
+.flutter/
+.packages
+*.packages
+pubspec.lock
+build/
+*.iml
+.idea/
+
+# Database
+*.db
+*.db-journal
+
+# Environment
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
+
+# Project specific
+expenses.db
